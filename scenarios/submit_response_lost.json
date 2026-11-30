@@ -1,0 +1,56 @@
+{
+  "scenario_id": "submit_response_lost",
+  "description": "Service accepts the t=0 submit but the workflow process dies before saving the response (HANDOFF \u00a711.5). Recovery must query by the original operation_key.",
+  "case_id": "case-001",
+  "task": {
+    "task_id": "task-001",
+    "operation_key": "case-001/task-001/create_order#1",
+    "sku": "SKU-RED-MUG",
+    "quantity": 2
+  },
+  "trigger_times": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "deadline": 30,
+  "service": {
+    "completion_delay_minutes": 25,
+    "final_outcome": "COMPLETED"
+  },
+  "faults": {
+    "lose_submit_response_at": [
+      0
+    ]
+  },
+  "expected_source": "implementer prediction derived from HANDOFF \u00a75 rules, written before first run",
+  "expected": {
+    "A": {
+      "workflow_runs": 4,
+      "tool_status_checks": 4,
+      "order_submit_attempts": 1,
+      "actual_orders": 1,
+      "successful_tasks": 1,
+      "business_completed_at": 25,
+      "task_confirmed_at": 30,
+      "final_task_state": "CONFIRMED",
+      "crashed_runs": 1,
+      "skipped_terminal_runs": 0,
+      "model_calls": 4
+    },
+    "B": {
+      "workflow_runs": 4,
+      "tool_status_checks": 4,
+      "order_submit_attempts": 1,
+      "actual_orders": 1,
+      "successful_tasks": 1,
+      "business_completed_at": 25,
+      "task_confirmed_at": 30,
+      "final_task_state": "CONFIRMED",
+      "crashed_runs": 1,
+      "skipped_terminal_runs": 0,
+      "model_calls": 1
+    }
+  }
+}

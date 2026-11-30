@@ -1,0 +1,57 @@
+{
+  "scenario_id": "crash_after_model_call",
+  "description": "Extra (not in HANDOFF list): the process dies after the model ledger row is written but before the workflow logs model_call_completed, at t=0. Tests that ledger-vs-log reconciliation detects the gap.",
+  "case_id": "case-001",
+  "task": {
+    "task_id": "task-001",
+    "operation_key": "case-001/task-001/create_order#1",
+    "sku": "SKU-RED-MUG",
+    "quantity": 2
+  },
+  "trigger_times": [
+    0,
+    10,
+    20,
+    30,
+    40
+  ],
+  "deadline": 40,
+  "service": {
+    "completion_delay_minutes": 25,
+    "final_outcome": "COMPLETED"
+  },
+  "faults": {
+    "crash_after_model_call_at": [
+      0
+    ]
+  },
+  "expected_source": "implementer prediction derived from HANDOFF \u00a75 rules, written before first run",
+  "expected": {
+    "A": {
+      "workflow_runs": 5,
+      "tool_status_checks": 4,
+      "order_submit_attempts": 1,
+      "actual_orders": 1,
+      "successful_tasks": 1,
+      "business_completed_at": 35,
+      "task_confirmed_at": 40,
+      "final_task_state": "CONFIRMED",
+      "crashed_runs": 1,
+      "skipped_terminal_runs": 0,
+      "model_calls": 5
+    },
+    "B": {
+      "workflow_runs": 5,
+      "tool_status_checks": 5,
+      "order_submit_attempts": 1,
+      "actual_orders": 1,
+      "successful_tasks": 1,
+      "business_completed_at": 35,
+      "task_confirmed_at": 40,
+      "final_task_state": "CONFIRMED",
+      "crashed_runs": 1,
+      "skipped_terminal_runs": 0,
+      "model_calls": 2
+    }
+  }
+}
