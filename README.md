@@ -1,6 +1,6 @@
 # Agent FinOps Experiment 01 — model call vs. state check ordering
 
-Deterministic, **mock-only** experiment (see `HANDOFF.md`). Two workflow variants place one order,
+Deterministic, **mock-only** experiment (designed from an internal handoff doc, not included in this repo). Two workflow variants place one order,
 wait for background processing, and confirm it:
 
 - **A**: model call → status query → act (re-plans on every trigger)

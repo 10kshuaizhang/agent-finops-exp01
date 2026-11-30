@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 results/tmp-*/
 results/manual-*/
+
+# Internal design doc (not published)
+HANDOFF.md
