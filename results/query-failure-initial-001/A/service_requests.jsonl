@@ -1,0 +1,1 @@
+{"accepted_at": 10, "final_outcome": "COMPLETED", "operation_key": "case-001/task-001/create_order#1", "order_id": "ord-d110a8215969", "request_parameters": "{\"quantity\":2,\"sku\":\"SKU-RED-MUG\"}", "scheduled_completion_at": 35, "service_status": "COMPLETED"}

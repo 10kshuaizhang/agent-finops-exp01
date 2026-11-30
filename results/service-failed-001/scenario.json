@@ -1,0 +1,52 @@
+{
+  "scenario_id": "service_failed",
+  "description": "Extra: background processing ends FAILED at t=25; both variants must record an explicit terminal failure, no success.",
+  "case_id": "case-001",
+  "task": {
+    "task_id": "task-001",
+    "operation_key": "case-001/task-001/create_order#1",
+    "sku": "SKU-RED-MUG",
+    "quantity": 2
+  },
+  "trigger_times": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "deadline": 30,
+  "service": {
+    "completion_delay_minutes": 25,
+    "final_outcome": "FAILED"
+  },
+  "faults": {},
+  "expected_source": "implementer prediction derived from HANDOFF \u00a75 rules, written before first run",
+  "expected": {
+    "A": {
+      "workflow_runs": 4,
+      "tool_status_checks": 4,
+      "order_submit_attempts": 1,
+      "actual_orders": 1,
+      "successful_tasks": 0,
+      "business_completed_at": null,
+      "task_confirmed_at": null,
+      "final_task_state": "FAILED",
+      "crashed_runs": 0,
+      "skipped_terminal_runs": 0,
+      "model_calls": 4
+    },
+    "B": {
+      "workflow_runs": 4,
+      "tool_status_checks": 4,
+      "order_submit_attempts": 1,
+      "actual_orders": 1,
+      "successful_tasks": 0,
+      "business_completed_at": null,
+      "task_confirmed_at": null,
+      "final_task_state": "FAILED",
+      "crashed_runs": 0,
+      "skipped_terminal_runs": 0,
+      "model_calls": 1
+    }
+  }
+}

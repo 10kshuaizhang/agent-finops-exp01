@@ -1,0 +1,154 @@
+{
+  "cost_basis": "unpriced",
+  "created_at_wall_utc": "2026-11-30T01:13:07.005467+00:00",
+  "execution_mode": "mock",
+  "experiment_id": "submit-response-lost-001",
+  "finished_at_wall_utc": "2026-11-30T01:13:07.447067+00:00",
+  "git": {
+    "commit": "52e3af302dc3ed5f0bd24f1b78adef3fd4881f21",
+    "src_or_scenarios_dirty": false
+  },
+  "harness_pid": 286191,
+  "package_version": "0.1.0",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "python_executable": "/workspace/agent-finops-exp01/.venv/bin/python",
+  "python_version": "3.13.5",
+  "scenario_id": "submit_response_lost",
+  "scenario_sha256": "e9918f42ab8a8eef771e9086f9752cb898a642c26ff4a8516cab8cc687869c69",
+  "scenario_source_path": "scenarios/submit_response_lost.json",
+  "source_sha256": "3e143acfd1d9c536b7d1551a80d64ea2714986da1d42ae24a940c84fd0e2d7db",
+  "sqlite_version": "3.46.1",
+  "status": "completed",
+  "tick_order": "variant A all ticks, then variant B all ticks (serial; independent state dirs)",
+  "ticks": [
+    {
+      "at": 0,
+      "exit_code": 75,
+      "expected_exit_code": 75,
+      "simulated_crash": true,
+      "stderr": "",
+      "stdout_json": null,
+      "subprocess_wall_ms": 62.765,
+      "variant": "A"
+    },
+    {
+      "at": 10,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 10,
+        "pid": 286196,
+        "result": "waiting",
+        "run_id": "run-54109fc60c484e74",
+        "variant": "A",
+        "wall_elapsed_ms": 5.225,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 58.117,
+      "variant": "A"
+    },
+    {
+      "at": 20,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 20,
+        "pid": 286197,
+        "result": "waiting",
+        "run_id": "run-5deab3ab6b7b49af",
+        "variant": "A",
+        "wall_elapsed_ms": 6.757,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 55.866,
+      "variant": "A"
+    },
+    {
+      "at": 30,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 30,
+        "pid": 286198,
+        "result": "confirmed",
+        "run_id": "run-69537a0e74534535",
+        "variant": "A",
+        "wall_elapsed_ms": 5.666,
+        "workflow_status": "CONFIRMED"
+      },
+      "subprocess_wall_ms": 52.012,
+      "variant": "A"
+    },
+    {
+      "at": 0,
+      "exit_code": 75,
+      "expected_exit_code": 75,
+      "simulated_crash": true,
+      "stderr": "",
+      "stdout_json": null,
+      "subprocess_wall_ms": 50.085,
+      "variant": "B"
+    },
+    {
+      "at": 10,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 10,
+        "pid": 286200,
+        "result": "waiting",
+        "run_id": "run-64598b85882d4c7c",
+        "variant": "B",
+        "wall_elapsed_ms": 4.355,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 51.401,
+      "variant": "B"
+    },
+    {
+      "at": 20,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 20,
+        "pid": 286201,
+        "result": "waiting",
+        "run_id": "run-b9e57eb2e7204e0d",
+        "variant": "B",
+        "wall_elapsed_ms": 5.415,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 54.305,
+      "variant": "B"
+    },
+    {
+      "at": 30,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 30,
+        "pid": 286202,
+        "result": "confirmed",
+        "run_id": "run-49bc361eebfa449f",
+        "variant": "B",
+        "wall_elapsed_ms": 5.346,
+        "workflow_status": "CONFIRMED"
+      },
+      "subprocess_wall_ms": 49.69,
+      "variant": "B"
+    }
+  ],
+  "time_unit": "virtual_minute"
+}

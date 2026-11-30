@@ -1,0 +1,604 @@
+{
+  "experiment_id": "terminal-retrigger-001",
+  "scenario_id": "terminal_retrigger",
+  "scenario_description": "Main timeline plus a re-trigger at t=40 after the task is CONFIRMED (HANDOFF §11.3).",
+  "labels": {
+    "execution_mode": "mock",
+    "cost_basis": "unpriced",
+    "actual_cost": null,
+    "time_unit": "virtual_minute",
+    "result_kind": "simulation (mock model, simulated service)",
+    "expected_values_source": "implementer prediction derived from HANDOFF §5 rules, written before first run"
+  },
+  "config": {
+    "python_version": "3.13.5",
+    "sqlite_version": "3.46.1",
+    "git": {
+      "commit": "52e3af302dc3ed5f0bd24f1b78adef3fd4881f21",
+      "src_or_scenarios_dirty": false
+    },
+    "source_sha256": "3e143acfd1d9c536b7d1551a80d64ea2714986da1d42ae24a940c84fd0e2d7db",
+    "scenario_sha256": "adeef13ac86020efdc1d65460e509e6727e107fbbbf7f7e807f935d99f8aafd4",
+    "trigger_times": [
+      0,
+      10,
+      20,
+      30,
+      40
+    ],
+    "deadline": 30,
+    "completion_delay_minutes": 25,
+    "final_outcome": "COMPLETED",
+    "faults": {},
+    "task": {
+      "task_id": "task-001",
+      "operation_key": "case-001/task-001/create_order#1",
+      "sku": "SKU-RED-MUG",
+      "quantity": 2
+    },
+    "case_id": "case-001",
+    "tick_order": "variant A all ticks, then variant B all ticks (serial; independent state dirs)",
+    "harness_status": "completed"
+  },
+  "variants": {
+    "A": {
+      "variant": "A",
+      "state_dir": "results/terminal-retrigger-001/A",
+      "state_meta": {
+        "experiment_id": "terminal-retrigger-001",
+        "variant": "A",
+        "scenario_sha256": "adeef13ac86020efdc1d65460e509e6727e107fbbbf7f7e807f935d99f8aafd4",
+        "last_tick_at": "40"
+      },
+      "measured": {
+        "workflow_runs": 5,
+        "model_calls": 4,
+        "tool_status_checks": 4,
+        "order_submit_attempts": 1,
+        "actual_orders": 1,
+        "successful_tasks": 1,
+        "business_completed_at": 25,
+        "task_confirmed_at": 30,
+        "final_task_state": "CONFIRMED",
+        "crashed_runs": 0,
+        "skipped_terminal_runs": 1
+      },
+      "derived": {
+        "model_calls_per_successful_task": 4.0,
+        "awaiting_confirmation_window": {
+          "state": "AWAITING_CONFIRMATION",
+          "from": 25,
+          "to": 30,
+          "minutes": 5,
+          "closed_by_confirmation": true
+        }
+      },
+      "success_evaluation": {
+        "success": true,
+        "checks": {
+          "order_completed": true,
+          "exactly_one_order": true,
+          "params_match_input": true,
+          "workflow_confirmed_by_deadline": true
+        }
+      },
+      "cost": {
+        "execution_mode": "mock",
+        "cost_basis": "unpriced",
+        "actual_cost": null,
+        "ledger_cost_basis_values": [
+          "unpriced"
+        ],
+        "ledger_actual_cost_all_null": true
+      },
+      "process_evidence": {
+        "run_pids": [
+          285990,
+          285991,
+          285992,
+          285993,
+          285994
+        ],
+        "distinct_pids": 5,
+        "distinct_run_ids": 5
+      },
+      "reconciliation": {
+        "status": "reconciled",
+        "model_calls_in_ledger": 4,
+        "model_call_started_events": 4,
+        "model_call_completed_events": 4,
+        "ledger_calls_without_completed_event": [],
+        "ledger_calls_without_completed_event_explained_by_crash": [],
+        "ledger_calls_without_completed_event_unexplained": [],
+        "completed_events_without_ledger_row": [],
+        "started_events_without_ledger_row": [],
+        "tool_call_count_mismatches": [],
+        "crashed_runs": []
+      },
+      "expected_vs_measured": {
+        "workflow_runs": {
+          "expected": 5,
+          "measured": 5,
+          "match": true
+        },
+        "model_calls": {
+          "expected": 4,
+          "measured": 4,
+          "match": true
+        },
+        "tool_status_checks": {
+          "expected": 4,
+          "measured": 4,
+          "match": true
+        },
+        "order_submit_attempts": {
+          "expected": 1,
+          "measured": 1,
+          "match": true
+        },
+        "actual_orders": {
+          "expected": 1,
+          "measured": 1,
+          "match": true
+        },
+        "successful_tasks": {
+          "expected": 1,
+          "measured": 1,
+          "match": true
+        },
+        "business_completed_at": {
+          "expected": 25,
+          "measured": 25,
+          "match": true
+        },
+        "task_confirmed_at": {
+          "expected": 30,
+          "measured": 30,
+          "match": true
+        },
+        "final_task_state": {
+          "expected": "CONFIRMED",
+          "measured": "CONFIRMED",
+          "match": true
+        },
+        "crashed_runs": {
+          "expected": 0,
+          "measured": 0,
+          "match": true
+        },
+        "skipped_terminal_runs": {
+          "expected": 1,
+          "measured": 1,
+          "match": true
+        }
+      },
+      "all_expected_match": true,
+      "timeline": [
+        {
+          "run_id": "run-ed1b231c416e4a3a",
+          "virtual_time": 0,
+          "pid": 285990,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "NEW",
+          "actions": "model -> query(NOT_FOUND) -> submit(ACCEPTED) -> wait",
+          "model_called": true,
+          "model_call_ids": [
+            "mc-5c857ccb415e4538"
+          ],
+          "model_call_reasons": [
+            "A: plan is generated on every non-terminal trigger, before any state check"
+          ],
+          "tool_status_checks": 1,
+          "tool_status_observed": "NOT_FOUND",
+          "order_submit_attempts": 1,
+          "result": "submitted",
+          "workflow_status_after": "WAITING",
+          "run_wall_elapsed_ms": 7.285
+        },
+        {
+          "run_id": "run-c88e8faa159d4c5a",
+          "virtual_time": 10,
+          "pid": 285991,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "WAITING",
+          "actions": "model -> query(PENDING) -> wait",
+          "model_called": true,
+          "model_call_ids": [
+            "mc-e7b40bf2522e4de6"
+          ],
+          "model_call_reasons": [
+            "A: plan is generated on every non-terminal trigger, before any state check"
+          ],
+          "tool_status_checks": 1,
+          "tool_status_observed": "PENDING",
+          "order_submit_attempts": 0,
+          "result": "waiting",
+          "workflow_status_after": "WAITING",
+          "run_wall_elapsed_ms": 4.892
+        },
+        {
+          "run_id": "run-3f4653d6e4a74c69",
+          "virtual_time": 20,
+          "pid": 285992,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "WAITING",
+          "actions": "model -> query(PENDING) -> wait",
+          "model_called": true,
+          "model_call_ids": [
+            "mc-8e31af689e61406c"
+          ],
+          "model_call_reasons": [
+            "A: plan is generated on every non-terminal trigger, before any state check"
+          ],
+          "tool_status_checks": 1,
+          "tool_status_observed": "PENDING",
+          "order_submit_attempts": 0,
+          "result": "waiting",
+          "workflow_status_after": "WAITING",
+          "run_wall_elapsed_ms": 6.017
+        },
+        {
+          "run_id": "run-776551e7e5b345f8",
+          "virtual_time": 30,
+          "pid": 285993,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "WAITING",
+          "actions": "model -> query(COMPLETED) -> confirm",
+          "model_called": true,
+          "model_call_ids": [
+            "mc-ab628330301946ba"
+          ],
+          "model_call_reasons": [
+            "A: plan is generated on every non-terminal trigger, before any state check"
+          ],
+          "tool_status_checks": 1,
+          "tool_status_observed": "COMPLETED",
+          "order_submit_attempts": 0,
+          "result": "confirmed",
+          "workflow_status_after": "CONFIRMED",
+          "run_wall_elapsed_ms": 7.72
+        },
+        {
+          "run_id": "run-0c0956d831654003",
+          "virtual_time": 40,
+          "pid": 285994,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "CONFIRMED",
+          "actions": "skip(terminal)",
+          "model_called": false,
+          "model_call_ids": [],
+          "model_call_reasons": [],
+          "tool_status_checks": 0,
+          "tool_status_observed": null,
+          "order_submit_attempts": 0,
+          "result": "skipped_terminal",
+          "workflow_status_after": "CONFIRMED",
+          "run_wall_elapsed_ms": 1.968
+        }
+      ],
+      "row_counts": {
+        "events": 32,
+        "model_call_ledger": 4,
+        "tool_call_ledger": 5,
+        "service_requests": 1
+      }
+    },
+    "B": {
+      "variant": "B",
+      "state_dir": "results/terminal-retrigger-001/B",
+      "state_meta": {
+        "experiment_id": "terminal-retrigger-001",
+        "variant": "B",
+        "scenario_sha256": "adeef13ac86020efdc1d65460e509e6727e107fbbbf7f7e807f935d99f8aafd4",
+        "last_tick_at": "40"
+      },
+      "measured": {
+        "workflow_runs": 5,
+        "model_calls": 1,
+        "tool_status_checks": 4,
+        "order_submit_attempts": 1,
+        "actual_orders": 1,
+        "successful_tasks": 1,
+        "business_completed_at": 25,
+        "task_confirmed_at": 30,
+        "final_task_state": "CONFIRMED",
+        "crashed_runs": 0,
+        "skipped_terminal_runs": 1
+      },
+      "derived": {
+        "model_calls_per_successful_task": 1.0,
+        "awaiting_confirmation_window": {
+          "state": "AWAITING_CONFIRMATION",
+          "from": 25,
+          "to": 30,
+          "minutes": 5,
+          "closed_by_confirmation": true
+        }
+      },
+      "success_evaluation": {
+        "success": true,
+        "checks": {
+          "order_completed": true,
+          "exactly_one_order": true,
+          "params_match_input": true,
+          "workflow_confirmed_by_deadline": true
+        }
+      },
+      "cost": {
+        "execution_mode": "mock",
+        "cost_basis": "unpriced",
+        "actual_cost": null,
+        "ledger_cost_basis_values": [
+          "unpriced"
+        ],
+        "ledger_actual_cost_all_null": true
+      },
+      "process_evidence": {
+        "run_pids": [
+          285995,
+          285996,
+          285997,
+          285998,
+          285999
+        ],
+        "distinct_pids": 5,
+        "distinct_run_ids": 5
+      },
+      "reconciliation": {
+        "status": "reconciled",
+        "model_calls_in_ledger": 1,
+        "model_call_started_events": 1,
+        "model_call_completed_events": 1,
+        "ledger_calls_without_completed_event": [],
+        "ledger_calls_without_completed_event_explained_by_crash": [],
+        "ledger_calls_without_completed_event_unexplained": [],
+        "completed_events_without_ledger_row": [],
+        "started_events_without_ledger_row": [],
+        "tool_call_count_mismatches": [],
+        "crashed_runs": []
+      },
+      "expected_vs_measured": {
+        "workflow_runs": {
+          "expected": 5,
+          "measured": 5,
+          "match": true
+        },
+        "model_calls": {
+          "expected": 1,
+          "measured": 1,
+          "match": true
+        },
+        "tool_status_checks": {
+          "expected": 4,
+          "measured": 4,
+          "match": true
+        },
+        "order_submit_attempts": {
+          "expected": 1,
+          "measured": 1,
+          "match": true
+        },
+        "actual_orders": {
+          "expected": 1,
+          "measured": 1,
+          "match": true
+        },
+        "successful_tasks": {
+          "expected": 1,
+          "measured": 1,
+          "match": true
+        },
+        "business_completed_at": {
+          "expected": 25,
+          "measured": 25,
+          "match": true
+        },
+        "task_confirmed_at": {
+          "expected": 30,
+          "measured": 30,
+          "match": true
+        },
+        "final_task_state": {
+          "expected": "CONFIRMED",
+          "measured": "CONFIRMED",
+          "match": true
+        },
+        "crashed_runs": {
+          "expected": 0,
+          "measured": 0,
+          "match": true
+        },
+        "skipped_terminal_runs": {
+          "expected": 1,
+          "measured": 1,
+          "match": true
+        }
+      },
+      "all_expected_match": true,
+      "timeline": [
+        {
+          "run_id": "run-b3a1dcec8f1e48bf",
+          "virtual_time": 0,
+          "pid": 285995,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "NEW",
+          "actions": "query(NOT_FOUND) -> model -> submit(ACCEPTED) -> wait",
+          "model_called": true,
+          "model_call_ids": [
+            "mc-4de8ec82279e4550"
+          ],
+          "model_call_reasons": [
+            "B: service returned authoritative NOT_FOUND for operation_key"
+          ],
+          "tool_status_checks": 1,
+          "tool_status_observed": "NOT_FOUND",
+          "order_submit_attempts": 1,
+          "result": "submitted",
+          "workflow_status_after": "WAITING",
+          "run_wall_elapsed_ms": 9.513
+        },
+        {
+          "run_id": "run-54a24ac269d8432b",
+          "virtual_time": 10,
+          "pid": 285996,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "WAITING",
+          "actions": "query(PENDING) -> wait",
+          "model_called": false,
+          "model_call_ids": [],
+          "model_call_reasons": [],
+          "tool_status_checks": 1,
+          "tool_status_observed": "PENDING",
+          "order_submit_attempts": 0,
+          "result": "waiting",
+          "workflow_status_after": "WAITING",
+          "run_wall_elapsed_ms": 5.319
+        },
+        {
+          "run_id": "run-9a6e2ac3a5b748b5",
+          "virtual_time": 20,
+          "pid": 285997,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "WAITING",
+          "actions": "query(PENDING) -> wait",
+          "model_called": false,
+          "model_call_ids": [],
+          "model_call_reasons": [],
+          "tool_status_checks": 1,
+          "tool_status_observed": "PENDING",
+          "order_submit_attempts": 0,
+          "result": "waiting",
+          "workflow_status_after": "WAITING",
+          "run_wall_elapsed_ms": 3.933
+        },
+        {
+          "run_id": "run-54ae5bfddb444cbb",
+          "virtual_time": 30,
+          "pid": 285998,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "WAITING",
+          "actions": "query(COMPLETED) -> confirm",
+          "model_called": false,
+          "model_call_ids": [],
+          "model_call_reasons": [],
+          "tool_status_checks": 1,
+          "tool_status_observed": "COMPLETED",
+          "order_submit_attempts": 0,
+          "result": "confirmed",
+          "workflow_status_after": "CONFIRMED",
+          "run_wall_elapsed_ms": 5.767
+        },
+        {
+          "run_id": "run-3e49e0aaab454e40",
+          "virtual_time": 40,
+          "pid": 285999,
+          "trigger_reason": "scheduled",
+          "workflow_status_before": "CONFIRMED",
+          "actions": "skip(terminal)",
+          "model_called": false,
+          "model_call_ids": [],
+          "model_call_reasons": [],
+          "tool_status_checks": 0,
+          "tool_status_observed": null,
+          "order_submit_attempts": 0,
+          "result": "skipped_terminal",
+          "workflow_status_after": "CONFIRMED",
+          "run_wall_elapsed_ms": 2.262
+        }
+      ],
+      "row_counts": {
+        "events": 26,
+        "model_call_ledger": 1,
+        "tool_call_ledger": 5,
+        "service_requests": 1
+      }
+    }
+  },
+  "comparison": {
+    "model_calls_A": 4,
+    "model_calls_B": 1,
+    "model_call_reduction_B_vs_A": 0.75,
+    "note": "Ratio holds only for this constructed scenario (fixed pending time and trigger interval). Mock calls; no tokens, latency, or price measured."
+  },
+  "auto_checks": {
+    "separate_state_dbs_per_variant": true,
+    "same_scenario_hash_both_variants": true,
+    "every_tick_new_process": true,
+    "ledger_reconciles_with_events": true,
+    "one_actual_order_each_variant": true,
+    "expected_values_match": true,
+    "mock_unpriced_null_cost": true
+  },
+  "ticks": [
+    {
+      "variant": "A",
+      "at": 0,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    },
+    {
+      "variant": "A",
+      "at": 10,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    },
+    {
+      "variant": "A",
+      "at": 20,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    },
+    {
+      "variant": "A",
+      "at": 30,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    },
+    {
+      "variant": "A",
+      "at": 40,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    },
+    {
+      "variant": "B",
+      "at": 0,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    },
+    {
+      "variant": "B",
+      "at": 10,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    },
+    {
+      "variant": "B",
+      "at": 20,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    },
+    {
+      "variant": "B",
+      "at": 30,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    },
+    {
+      "variant": "B",
+      "at": 40,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false
+    }
+  ]
+}
