@@ -1,0 +1,170 @@
+{
+  "cost_basis": "unpriced",
+  "created_at_wall_utc": "2026-11-30T01:15:38.275607+00:00",
+  "execution_mode": "mock",
+  "experiment_id": "pending-order-002",
+  "finished_at_wall_utc": "2026-11-30T01:15:38.691172+00:00",
+  "git": {
+    "commit": "342d2d989b81e3468ab0b7c4e4c9ab83458e7139",
+    "src_or_scenarios_dirty": false
+  },
+  "harness_pid": 288078,
+  "package_version": "0.1.0",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "python_executable": "/workspace/agent-finops-exp01/.venv/bin/python",
+  "python_version": "3.13.5",
+  "scenario_id": "pending_order",
+  "scenario_sha256": "ef53069f7330118e384b9cc1905b52a5969873fb2ac23bbfbecb33b1690bea61",
+  "scenario_source_path": "scenarios/pending_order.json",
+  "source_sha256": "3e143acfd1d9c536b7d1551a80d64ea2714986da1d42ae24a940c84fd0e2d7db",
+  "sqlite_version": "3.46.1",
+  "status": "completed",
+  "tick_order": "variant A all ticks, then variant B all ticks (serial; independent state dirs)",
+  "ticks": [
+    {
+      "at": 0,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 0,
+        "pid": 288082,
+        "result": "submitted",
+        "run_id": "run-5f26b0f071b34797",
+        "variant": "A",
+        "wall_elapsed_ms": 8.367,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 66.153,
+      "variant": "A"
+    },
+    {
+      "at": 10,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 10,
+        "pid": 288083,
+        "result": "waiting",
+        "run_id": "run-9096e07715744729",
+        "variant": "A",
+        "wall_elapsed_ms": 6.67,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 50.672,
+      "variant": "A"
+    },
+    {
+      "at": 20,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 20,
+        "pid": 288084,
+        "result": "waiting",
+        "run_id": "run-cb3084c1c1724316",
+        "variant": "A",
+        "wall_elapsed_ms": 5.001,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 46.693,
+      "variant": "A"
+    },
+    {
+      "at": 30,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 30,
+        "pid": 288085,
+        "result": "confirmed",
+        "run_id": "run-e2814e05e9444aa3",
+        "variant": "A",
+        "wall_elapsed_ms": 7.869,
+        "workflow_status": "CONFIRMED"
+      },
+      "subprocess_wall_ms": 47.397,
+      "variant": "A"
+    },
+    {
+      "at": 0,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 0,
+        "pid": 288086,
+        "result": "submitted",
+        "run_id": "run-876a58af4ef149b3",
+        "variant": "B",
+        "wall_elapsed_ms": 7.284,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 58.493,
+      "variant": "B"
+    },
+    {
+      "at": 10,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 10,
+        "pid": 288090,
+        "result": "waiting",
+        "run_id": "run-52c120ea0d7046e3",
+        "variant": "B",
+        "wall_elapsed_ms": 5.969,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 48.478,
+      "variant": "B"
+    },
+    {
+      "at": 20,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 20,
+        "pid": 288091,
+        "result": "waiting",
+        "run_id": "run-2fcaa0cd49e24d80",
+        "variant": "B",
+        "wall_elapsed_ms": 8.718,
+        "workflow_status": "WAITING"
+      },
+      "subprocess_wall_ms": 46.975,
+      "variant": "B"
+    },
+    {
+      "at": 30,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "simulated_crash": false,
+      "stderr": "",
+      "stdout_json": {
+        "at": 30,
+        "pid": 288092,
+        "result": "confirmed",
+        "run_id": "run-b5bc0f62717e4d05",
+        "variant": "B",
+        "wall_elapsed_ms": 5.472,
+        "workflow_status": "CONFIRMED"
+      },
+      "subprocess_wall_ms": 44.487,
+      "variant": "B"
+    }
+  ],
+  "time_unit": "virtual_minute"
+}
