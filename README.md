@@ -80,3 +80,11 @@ python -m unittest discover -s tests -v
 0 ok · 2 invalid config/arguments · 3 non-monotonic `--at` · 4 state dir belongs to another
 experiment/variant/scenario · 5 results dir exists · 6 a tick subprocess failed unexpectedly ·
 75/76 simulated crash inside a tick (only when the scenario schedules it).
+
+## Experiment 02
+
+A follow-on offline experiment lives in [`exp02/`](exp02/). It asks whether, for the same
+ten paired synthetic orders, cost ranking flips under two success definitions
+(order-complete vs confirmed-complete) and across deadlines and query prices. Strategies
+are named **stop** and **recover** (not A/B). See `exp02/README.md`. Experiment 01 results
+and code in this directory stay as they are; run exp02 from `exp02/`.

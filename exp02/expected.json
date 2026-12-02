@@ -1,0 +1,142 @@
+{
+  "source": "Hand calculation from EXP02_HANDOFF.md section 5, written before the first run. The analyzer does not read this file to fill measured metrics; only the report comparison and tests load it.",
+  "main_window": {
+    "T": 30,
+    "q": "0.50",
+    "stop": {
+      "arrivals": 10,
+      "submits": 10,
+      "correctly_completed_orders": 10,
+      "recover_queries": 0,
+      "correct_inbox_receipts": 8,
+      "total_cost": "10",
+      "cost_per_successful_order": "1.00",
+      "cost_per_confirmed_success": "1.25"
+    },
+    "recover": {
+      "arrivals": 10,
+      "submits": 10,
+      "correctly_completed_orders": 10,
+      "recover_queries": 2,
+      "correct_inbox_receipts": 10,
+      "total_cost": "11",
+      "cost_per_successful_order": "1.10",
+      "cost_per_confirmed_success": "1.10"
+    }
+  },
+  "price_sweep": {
+    "T": 30,
+    "rows": [
+      {
+        "q": "0",
+        "stop_C_over_O": "1.00",
+        "recover_C_over_O": "1.00",
+        "stop_C_over_E": "1.25",
+        "recover_C_over_E": "1.00",
+        "o_ranking": "tie",
+        "e_ranking": "recover_cheaper"
+      },
+      {
+        "q": "0.50",
+        "stop_C_over_O": "1.00",
+        "recover_C_over_O": "1.10",
+        "stop_C_over_E": "1.25",
+        "recover_C_over_E": "1.10",
+        "o_ranking": "stop_cheaper",
+        "e_ranking": "recover_cheaper"
+      },
+      {
+        "q": "1.25",
+        "stop_C_over_O": "1.00",
+        "recover_C_over_O": "1.25",
+        "stop_C_over_E": "1.25",
+        "recover_C_over_E": "1.25",
+        "o_ranking": "stop_cheaper",
+        "e_ranking": "tie"
+      },
+      {
+        "q": "2.00",
+        "stop_C_over_O": "1.00",
+        "recover_C_over_O": "1.40",
+        "stop_C_over_E": "1.25",
+        "recover_C_over_E": "1.40",
+        "o_ranking": "stop_cheaper",
+        "e_ranking": "stop_cheaper"
+      }
+    ]
+  },
+  "deadline_sweep": {
+    "q": "0.50",
+    "rows": [
+      {
+        "T": 24,
+        "stop": {
+          "submits": 10,
+          "recover_queries": 0,
+          "completed": 0,
+          "confirmed": 0,
+          "cost": "10",
+          "C_over_O": null,
+          "C_over_E": null
+        },
+        "recover": {
+          "submits": 10,
+          "recover_queries": 0,
+          "completed": 0,
+          "confirmed": 0,
+          "cost": "10",
+          "C_over_O": null,
+          "C_over_E": null
+        }
+      },
+      {
+        "T": 29,
+        "stop": {
+          "submits": 10,
+          "recover_queries": 0,
+          "completed": 10,
+          "confirmed": 8,
+          "cost": "10",
+          "C_over_O": "1.00",
+          "C_over_E": "1.25"
+        },
+        "recover": {
+          "submits": 10,
+          "recover_queries": 0,
+          "completed": 10,
+          "confirmed": 8,
+          "cost": "10",
+          "C_over_O": "1.00",
+          "C_over_E": "1.25"
+        }
+      },
+      {
+        "T": 30,
+        "stop": {
+          "submits": 10,
+          "recover_queries": 0,
+          "completed": 10,
+          "confirmed": 8,
+          "cost": "10",
+          "C_over_O": "1.00",
+          "C_over_E": "1.25"
+        },
+        "recover": {
+          "submits": 10,
+          "recover_queries": 2,
+          "completed": 10,
+          "confirmed": 10,
+          "cost": "11",
+          "C_over_O": "1.10",
+          "C_over_E": "1.10"
+        }
+      }
+    ]
+  },
+  "incremental_cost_per_extra_confirmation": {
+    "T": 30,
+    "q": "0.50",
+    "value": "0.50",
+    "note": "Not the same as the query price at which average E-unit costs are equal (q=1.25)."
+  }
+}

@@ -1,0 +1,61 @@
+strategy,case_id,task_id,operation_key,T,order_success,end_to_end_success,rationale,order_completed_at,confirmed_at,submit_count,query_count
+recover,case-01,task-01,case-01/task-01/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-02,task-02,case-02/task-02/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-03,task-03,case-03/task-03/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-04,task-04,case-04/task-04/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-05,task-05,case-05/task-05/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-06,task-06,case-06/task-06/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-07,task-07,case-07/task-07/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-08,task-08,case-08/task-08/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-09,task-09,case-09/task-09/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-10,task-10,case-10/task-10/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-01,task-01,case-01/task-01/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-02,task-02,case-02/task-02/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-03,task-03,case-03/task-03/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-04,task-04,case-04/task-04/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-05,task-05,case-05/task-05/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-06,task-06,case-06/task-06/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-07,task-07,case-07/task-07/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-08,task-08,case-08/task-08/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-09,task-09,case-09/task-09/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+stop,case-10,task-10,case-10/task-10/create_order#1,24,0,0,"order exists but is not COMPLETED by T=24 (completed_at=25, status=COMPLETED)",,,1,0
+recover,case-01,task-01,case-01/task-01/create_order#1,29,1,1,exactly one correct completed order ord-recover-case-01 at t=25; inbox confirmation inbox-recover-t25-s014-case-01 for the same order at t=25,25,25,1,0
+recover,case-02,task-02,case-02/task-02/create_order#1,29,1,1,exactly one correct completed order ord-recover-case-02 at t=25; inbox confirmation inbox-recover-t25-s019-case-02 for the same order at t=25,25,25,1,0
+recover,case-03,task-03,case-03/task-03/create_order#1,29,1,1,exactly one correct completed order ord-recover-case-03 at t=25; inbox confirmation inbox-recover-t25-s024-case-03 for the same order at t=25,25,25,1,0
+recover,case-04,task-04,case-04/task-04/create_order#1,29,1,1,exactly one correct completed order ord-recover-case-04 at t=25; inbox confirmation inbox-recover-t25-s029-case-04 for the same order at t=25,25,25,1,0
+recover,case-05,task-05,case-05/task-05/create_order#1,29,1,1,exactly one correct completed order ord-recover-case-05 at t=25; inbox confirmation inbox-recover-t25-s034-case-05 for the same order at t=25,25,25,1,0
+recover,case-06,task-06,case-06/task-06/create_order#1,29,1,1,exactly one correct completed order ord-recover-case-06 at t=25; inbox confirmation inbox-recover-t25-s039-case-06 for the same order at t=25,25,25,1,0
+recover,case-07,task-07,case-07/task-07/create_order#1,29,1,1,exactly one correct completed order ord-recover-case-07 at t=25; inbox confirmation inbox-recover-t25-s044-case-07 for the same order at t=25,25,25,1,0
+recover,case-08,task-08,case-08/task-08/create_order#1,29,1,1,exactly one correct completed order ord-recover-case-08 at t=25; inbox confirmation inbox-recover-t25-s049-case-08 for the same order at t=25,25,25,1,0
+recover,case-09,task-09,case-09/task-09/create_order#1,29,1,0,exactly one correct completed order ord-recover-case-09 at t=25; O(T) holds but no inbox completion confirmation for this order by T (service COMPLETED is not sufficient),25,,1,0
+recover,case-10,task-10,case-10/task-10/create_order#1,29,1,0,exactly one correct completed order ord-recover-case-10 at t=25; O(T) holds but no inbox completion confirmation for this order by T (service COMPLETED is not sufficient),25,,1,0
+stop,case-01,task-01,case-01/task-01/create_order#1,29,1,1,exactly one correct completed order ord-stop-case-01 at t=25; inbox confirmation inbox-stop-t25-s014-case-01 for the same order at t=25,25,25,1,0
+stop,case-02,task-02,case-02/task-02/create_order#1,29,1,1,exactly one correct completed order ord-stop-case-02 at t=25; inbox confirmation inbox-stop-t25-s019-case-02 for the same order at t=25,25,25,1,0
+stop,case-03,task-03,case-03/task-03/create_order#1,29,1,1,exactly one correct completed order ord-stop-case-03 at t=25; inbox confirmation inbox-stop-t25-s024-case-03 for the same order at t=25,25,25,1,0
+stop,case-04,task-04,case-04/task-04/create_order#1,29,1,1,exactly one correct completed order ord-stop-case-04 at t=25; inbox confirmation inbox-stop-t25-s029-case-04 for the same order at t=25,25,25,1,0
+stop,case-05,task-05,case-05/task-05/create_order#1,29,1,1,exactly one correct completed order ord-stop-case-05 at t=25; inbox confirmation inbox-stop-t25-s034-case-05 for the same order at t=25,25,25,1,0
+stop,case-06,task-06,case-06/task-06/create_order#1,29,1,1,exactly one correct completed order ord-stop-case-06 at t=25; inbox confirmation inbox-stop-t25-s039-case-06 for the same order at t=25,25,25,1,0
+stop,case-07,task-07,case-07/task-07/create_order#1,29,1,1,exactly one correct completed order ord-stop-case-07 at t=25; inbox confirmation inbox-stop-t25-s044-case-07 for the same order at t=25,25,25,1,0
+stop,case-08,task-08,case-08/task-08/create_order#1,29,1,1,exactly one correct completed order ord-stop-case-08 at t=25; inbox confirmation inbox-stop-t25-s049-case-08 for the same order at t=25,25,25,1,0
+stop,case-09,task-09,case-09/task-09/create_order#1,29,1,0,exactly one correct completed order ord-stop-case-09 at t=25; O(T) holds but no inbox completion confirmation for this order by T (service COMPLETED is not sufficient),25,,1,0
+stop,case-10,task-10,case-10/task-10/create_order#1,29,1,0,exactly one correct completed order ord-stop-case-10 at t=25; O(T) holds but no inbox completion confirmation for this order by T (service COMPLETED is not sufficient),25,,1,0
+recover,case-01,task-01,case-01/task-01/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-01 at t=25; inbox confirmation inbox-recover-t25-s014-case-01 for the same order at t=25,25,25,1,0
+recover,case-02,task-02,case-02/task-02/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-02 at t=25; inbox confirmation inbox-recover-t25-s019-case-02 for the same order at t=25,25,25,1,0
+recover,case-03,task-03,case-03/task-03/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-03 at t=25; inbox confirmation inbox-recover-t25-s024-case-03 for the same order at t=25,25,25,1,0
+recover,case-04,task-04,case-04/task-04/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-04 at t=25; inbox confirmation inbox-recover-t25-s029-case-04 for the same order at t=25,25,25,1,0
+recover,case-05,task-05,case-05/task-05/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-05 at t=25; inbox confirmation inbox-recover-t25-s034-case-05 for the same order at t=25,25,25,1,0
+recover,case-06,task-06,case-06/task-06/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-06 at t=25; inbox confirmation inbox-recover-t25-s039-case-06 for the same order at t=25,25,25,1,0
+recover,case-07,task-07,case-07/task-07/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-07 at t=25; inbox confirmation inbox-recover-t25-s044-case-07 for the same order at t=25,25,25,1,0
+recover,case-08,task-08,case-08/task-08/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-08 at t=25; inbox confirmation inbox-recover-t25-s049-case-08 for the same order at t=25,25,25,1,0
+recover,case-09,task-09,case-09/task-09/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-09 at t=25; inbox confirmation inbox-recover-t30-s005-case-09 for the same order at t=30,25,30,1,1
+recover,case-10,task-10,case-10/task-10/create_order#1,30,1,1,exactly one correct completed order ord-recover-case-10 at t=25; inbox confirmation inbox-recover-t30-s011-case-10 for the same order at t=30,25,30,1,1
+stop,case-01,task-01,case-01/task-01/create_order#1,30,1,1,exactly one correct completed order ord-stop-case-01 at t=25; inbox confirmation inbox-stop-t25-s014-case-01 for the same order at t=25,25,25,1,0
+stop,case-02,task-02,case-02/task-02/create_order#1,30,1,1,exactly one correct completed order ord-stop-case-02 at t=25; inbox confirmation inbox-stop-t25-s019-case-02 for the same order at t=25,25,25,1,0
+stop,case-03,task-03,case-03/task-03/create_order#1,30,1,1,exactly one correct completed order ord-stop-case-03 at t=25; inbox confirmation inbox-stop-t25-s024-case-03 for the same order at t=25,25,25,1,0
+stop,case-04,task-04,case-04/task-04/create_order#1,30,1,1,exactly one correct completed order ord-stop-case-04 at t=25; inbox confirmation inbox-stop-t25-s029-case-04 for the same order at t=25,25,25,1,0
+stop,case-05,task-05,case-05/task-05/create_order#1,30,1,1,exactly one correct completed order ord-stop-case-05 at t=25; inbox confirmation inbox-stop-t25-s034-case-05 for the same order at t=25,25,25,1,0
+stop,case-06,task-06,case-06/task-06/create_order#1,30,1,1,exactly one correct completed order ord-stop-case-06 at t=25; inbox confirmation inbox-stop-t25-s039-case-06 for the same order at t=25,25,25,1,0
+stop,case-07,task-07,case-07/task-07/create_order#1,30,1,1,exactly one correct completed order ord-stop-case-07 at t=25; inbox confirmation inbox-stop-t25-s044-case-07 for the same order at t=25,25,25,1,0
+stop,case-08,task-08,case-08/task-08/create_order#1,30,1,1,exactly one correct completed order ord-stop-case-08 at t=25; inbox confirmation inbox-stop-t25-s049-case-08 for the same order at t=25,25,25,1,0
+stop,case-09,task-09,case-09/task-09/create_order#1,30,1,0,exactly one correct completed order ord-stop-case-09 at t=25; O(T) holds but no inbox completion confirmation for this order by T (service COMPLETED is not sufficient),25,,1,0
+stop,case-10,task-10,case-10/task-10/create_order#1,30,1,0,exactly one correct completed order ord-stop-case-10 at t=25; O(T) holds but no inbox completion confirmation for this order by T (service COMPLETED is not sufficient),25,,1,0

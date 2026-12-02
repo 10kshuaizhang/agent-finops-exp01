@@ -1,0 +1,13 @@
+T,q,stop_total_cost,recover_total_cost,stop_order_successes,recover_order_successes,stop_end_to_end_successes,recover_end_to_end_successes,stop_C_over_O,recover_C_over_O,stop_C_over_E,recover_C_over_E,o_ranking,e_ranking,ranking_flip,incremental_cost_per_extra_confirmation
+24,0,10,10,0,0,0,0,,,,,undefined,undefined,undefined,
+24,0.5,10,10,0,0,0,0,,,,,undefined,undefined,undefined,
+24,1.25,10,10,0,0,0,0,,,,,undefined,undefined,undefined,
+24,2,10,10,0,0,0,0,,,,,undefined,undefined,undefined,
+29,0,10,10,10,10,8,8,1,1,1.25,1.25,tie,tie,no_flip,
+29,0.5,10,10,10,10,8,8,1,1,1.25,1.25,tie,tie,no_flip,
+29,1.25,10,10,10,10,8,8,1,1,1.25,1.25,tie,tie,no_flip,
+29,2,10,10,10,10,8,8,1,1,1.25,1.25,tie,tie,no_flip,
+30,0,10,10,10,10,8,10,1,1,1.25,1,tie,recover_cheaper,no_flip,0
+30,0.5,10,11,10,10,8,10,1,1.1,1.25,1.1,stop_cheaper,recover_cheaper,flip,0.5
+30,1.25,10,12.5,10,10,8,10,1,1.25,1.25,1.25,stop_cheaper,tie,no_flip,1.25
+30,2,10,14,10,10,8,10,1,1.4,1.25,1.4,stop_cheaper,stop_cheaper,no_flip,2

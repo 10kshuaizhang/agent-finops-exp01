@@ -1,0 +1,39 @@
+{
+  "actual_cost": null,
+  "code_sha256": "8bed1ebdd4bac0138e7a8f32a7bacbbf60d053d22848af0e5ade4888f7850033",
+  "code_version": "0.2.0",
+  "cost_basis": "synthetic_units",
+  "execution_mode": "mock",
+  "experiment_id": "exp02",
+  "lost_response_cases": [
+    "case-09",
+    "case-10"
+  ],
+  "n_cases": 10,
+  "price_table": {
+    "accepted_submit_unit_cost": "1",
+    "actual_cost": null,
+    "cost_basis": "synthetic_units",
+    "note": "Prices are applied at analysis time. Usage records store quantities only.",
+    "other_actions_unit_cost": "0",
+    "recover_query_unit_cost_base": "0.50"
+  },
+  "python_version": "3.13.5",
+  "run_id": "batch-001",
+  "scenario_id": "confirmation_loss",
+  "scenario_path": "/workspace/agent-finops-exp01/exp02/scenarios/confirmation_loss.json",
+  "scenario_sha256": "902d91f8a4f2c6460790c2d1c494692e15d0424b12c4a273045ccd4157d57e83",
+  "sqlite_version": "3.46.1",
+  "strategies": [
+    "stop",
+    "recover"
+  ],
+  "time_unit": "virtual_minute",
+  "timeline": {
+    "complete_at": 25,
+    "main_deadline": 30,
+    "query_available_at": 30,
+    "recover_at": 30,
+    "submit_at": 0
+  }
+}

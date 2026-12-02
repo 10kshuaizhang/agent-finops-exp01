@@ -82,3 +82,10 @@ python -m unittest discover -s tests                                         # R
    validation rule, retry config, price source + date. Key via env var only.
 Entry: `cd /workspace/agent-finops-exp01 && source .venv/bin/activate && export PYTHONPATH="$PWD/src" &&
 python -m unittest discover -s tests -v`; new runs go to new suffixes (`scripts/run_all.sh 004`).
+
+## Session 2 — 2026-12-02 (Asia/Shanghai, UTC+8)
+
+Experiment 02 (success-definition cost ranking) was implemented under `exp02/` without
+modifying experiment 01 result directories or the exp01 package. See `exp02/PROGRESS.md`
+for commands, result directories and the next entry point. This file’s Session 1 notes
+are unchanged.
