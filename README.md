@@ -88,3 +88,7 @@ ten paired synthetic orders, cost ranking flips under two success definitions
 (order-complete vs confirmed-complete) and across deadlines and query prices. Strategies
 are named **stop** and **recover** (not A/B). See `exp02/README.md`. Experiment 01 results
 and code in this directory stay as they are; run exp02 from `exp02/`.
+
+## Experiment 04
+
+[Order delivery under timeout](exp04/README.md) extends the success-definition analysis with pre-commit and post-commit failures, late client receipts, and a paired comparison of idempotent replay versus lookup-first recovery. Includes executable source, SQLite evidence and verification.

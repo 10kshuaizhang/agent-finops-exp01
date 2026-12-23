@@ -1,0 +1,29 @@
+{
+  "stop": {
+    "models": 4,
+    "submits": 4,
+    "lookups": 0,
+    "units": 48,
+    "reported": 2,
+    "committed": 3,
+    "delivered": 1
+  },
+  "replay": {
+    "models": 4,
+    "submits": 6,
+    "lookups": 0,
+    "units": 52,
+    "reported": 4,
+    "committed": 4,
+    "delivered": 3
+  },
+  "lookup": {
+    "models": 4,
+    "submits": 5,
+    "lookups": 2,
+    "units": 52,
+    "reported": 4,
+    "committed": 4,
+    "delivered": 3
+  }
+}

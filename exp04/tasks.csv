@@ -1,0 +1,13 @@
+task,policy,scenario,models,submits,lookups,units,orders,order_id,receipt_id,receipt_ms,reported,committed,delivered
+stop/normal,stop,normal,1,1,0,12,1,1,1,150,1,1,1
+stop/before_commit,stop,before_commit,1,1,0,12,0,,,,0,0,0
+stop/after_commit,stop,after_commit,1,1,0,12,1,2,,,0,1,0
+stop/late_receipt,stop,late_receipt,1,1,0,12,1,3,3,1140,1,1,0
+replay/normal,replay,normal,1,1,0,12,1,4,4,150,1,1,1
+replay/before_commit,replay,before_commit,1,2,0,14,1,5,5,390,1,1,1
+replay/after_commit,replay,after_commit,1,2,0,14,1,6,6,390,1,1,1
+replay/late_receipt,replay,late_receipt,1,1,0,12,1,7,7,1140,1,1,0
+lookup/normal,lookup,normal,1,1,0,12,1,8,8,150,1,1,1
+lookup/before_commit,lookup,before_commit,1,2,1,15,1,9,9,410,1,1,1
+lookup/after_commit,lookup,after_commit,1,1,1,13,1,10,10,370,1,1,1
+lookup/late_receipt,lookup,late_receipt,1,1,0,12,1,11,11,1140,1,1,0
