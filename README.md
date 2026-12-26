@@ -97,6 +97,6 @@ and code in this directory stay as they are; run exp02 from `exp02/`.
 
 [Order delivery under timeout](exp04/README.md) extends the success-definition analysis with pre-commit and post-commit failures, late client receipts, and a paired comparison of idempotent replay versus lookup-first recovery. Includes executable source, SQLite evidence and verification.
 
-## Experiment 05 · Offline pilot
+## Experiment 05 · Tool definitions
 
-[Unused tool definitions](exp05/README.md) compares four serialized request bodies. The [size record](exp05/offline/summary.csv) reports JSON bytes only. Live mode targets DeepSeek. No live model observations or billed usage were recorded.
+[Unused tool definitions](exp05/README.md) compares four serialized request bodies. The [size record](exp05/offline/summary.csv) reports JSON bytes only. Live mode targets DeepSeek. [DeepSeek pilot results](exp05/results/pilot-01/README.md) include metered token usage and estimated cost.

@@ -104,3 +104,7 @@ This archive update did not rerun experiments.
 EXP04 experiment and article published (author confirmed). EXP05 live provider switched to DeepSeek. Offline evidence only so far.
 
 After EXP05 acceptance, review experiments 01–05 in sequence. For each, reconstruct the original decision, predict a trace before opening results, inspect the actual implementation and records, explain a counterexample and identify the production evidence still needed. Finish by defending a single workflow design across all five cases.
+
+## EXP05 · 2026-12-26
+
+[Live pilot 01](exp05/results/pilot-01/README.md) accepted for the single prompt. 12 scored selections. No order execution. Next: review EXP01–05 before further trials.
