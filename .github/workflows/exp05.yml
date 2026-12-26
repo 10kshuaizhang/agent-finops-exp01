@@ -1,0 +1,28 @@
+name: EXP05 DeepSeek pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [exp05/launch.txt]
+permissions:
+  contents: read
+concurrency: exp05-pilot
+jobs:
+  pilot:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Request twelve tool selections
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python3 -I exp05/run.py --live-model deepseek-flash --out pilot
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp05-observations
+          path: pilot/observations.jsonl
+          retention-days: 7

@@ -98,3 +98,9 @@ are unchanged.
 - EXP05 restored from EXP05-pilot.zip. [Offline request sizes](exp05/offline/summary.csv) transcribed from the original preflight. No tokens, latency, accuracy or price observations yet.
 
 This archive update did not rerun experiments.
+
+## Series update · 2026-12-26
+
+EXP04 experiment and article published (author confirmed). EXP05 live provider switched to DeepSeek. Offline evidence only so far.
+
+After EXP05 acceptance, review experiments 01–05 in sequence. For each, reconstruct the original decision, predict a trace before opening results, inspect the actual implementation and records, explain a counterexample and identify the production evidence still needed. Finish by defending a single workflow design across all five cases.

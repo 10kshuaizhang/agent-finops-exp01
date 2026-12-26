@@ -99,4 +99,4 @@ and code in this directory stay as they are; run exp02 from `exp02/`.
 
 ## Experiment 05 · Offline pilot
 
-[Unused tool definitions](exp05/README.md) compares four serialized request bodies. The [size record](exp05/offline/summary.csv) reports JSON bytes only. The archived live-mode script targets OpenAI. No live model observations or billed usage were recorded.
+[Unused tool definitions](exp05/README.md) compares four serialized request bodies. The [size record](exp05/offline/summary.csv) reports JSON bytes only. Live mode targets DeepSeek. No live model observations or billed usage were recorded.
