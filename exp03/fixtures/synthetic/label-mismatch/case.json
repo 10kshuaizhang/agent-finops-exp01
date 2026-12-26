@@ -1,0 +1,6 @@
+{
+  "description": "Clean control with the task_id of local b started/completed changed to T2. The ledger keeps T1.",
+  "mock_mode": "synthetic",
+  "role": "label_mismatch",
+  "title": "Same call IDs everywhere, local b labelled T2, ledger says T1"
+}

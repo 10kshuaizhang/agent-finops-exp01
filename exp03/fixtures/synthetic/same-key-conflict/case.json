@@ -1,0 +1,6 @@
+{
+  "description": "Counterexample plus a second ledger row for b with a different task_id, and a second start event for d with a different run_id/event_id. Both keys must be quarantined and flagged, not merged.",
+  "mock_mode": "synthetic",
+  "role": "same_key_conflict",
+  "title": "Same-key records with conflicting content are isolated"
+}

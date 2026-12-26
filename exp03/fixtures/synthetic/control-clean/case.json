@@ -1,0 +1,6 @@
+{
+  "description": "Only b and d; start, completion and ledger all present.",
+  "mock_mode": "synthetic",
+  "role": "control",
+  "title": "Clean control: b and d fully recorded"
+}

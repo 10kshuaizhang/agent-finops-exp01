@@ -89,3 +89,12 @@ Experiment 02 (success-definition cost ranking) was implemented under `exp02/` w
 modifying experiment 01 result directories or the exp01 package. See `exp02/PROGRESS.md`
 for commands, result directories and the next entry point. This file’s Session 1 notes
 are unchanged.
+
+## Archive reconciliation · 2026-12-26
+
+- EXP01 and EXP02 have existing [order](results/pending-order-001/summary.json) and [confirmation](exp02/results/batch-001/summary.csv) records.
+- EXP03 restored from agent-finops-exp03-results.zip, including [review-001](exp03/results/review-001/report.md), source, fixtures and tests. Archived mock ledger counts and synthetic faults are separate.
+- EXP04 [task records](exp04/tasks.csv) and [summary](exp04/summary.json) use virtual time and illustrative cost units.
+- EXP05 restored from EXP05-pilot.zip. [Offline request sizes](exp05/offline/summary.csv) transcribed from the original preflight. No tokens, latency, accuracy or price observations yet.
+
+This archive update did not rerun experiments.

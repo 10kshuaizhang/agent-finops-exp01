@@ -89,6 +89,14 @@ ten paired synthetic orders, cost ranking flips under two success definitions
 are named **stop** and **recover** (not A/B). See `exp02/README.md`. Experiment 01 results
 and code in this directory stay as they are; run exp02 from `exp02/`.
 
+## Experiment 03
+
+[Reconcile model calls by task](exp03/README.md) uses archived mock traces and synthetic counterexamples. See the [original report](exp03/results/review-001/report.md) and [per-call evidence](exp03/results/review-001/by_call.csv).
+
 ## Experiment 04
 
 [Order delivery under timeout](exp04/README.md) extends the success-definition analysis with pre-commit and post-commit failures, late client receipts, and a paired comparison of idempotent replay versus lookup-first recovery. Includes executable source, SQLite evidence and verification.
+
+## Experiment 05 · Offline pilot
+
+[Unused tool definitions](exp05/README.md) compares four serialized request bodies. The [size record](exp05/offline/summary.csv) reports JSON bytes only. The archived live-mode script targets OpenAI. No live model observations or billed usage were recorded.

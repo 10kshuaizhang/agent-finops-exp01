@@ -1,0 +1,14 @@
+{
+  "description": "Counterexample with ledger c carrying arrival_virtual_time=40. Occurrence window fixed at [0,30]; reconciled on data visible at 30 and at 40.",
+  "mock_mode": "synthetic",
+  "role": "late_arrival",
+  "snapshots": [
+    30,
+    40
+  ],
+  "title": "Ledger record c occurred at 0 but arrived at 40",
+  "window": [
+    0,
+    30
+  ]
+}

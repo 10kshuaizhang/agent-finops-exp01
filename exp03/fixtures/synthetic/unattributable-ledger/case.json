@@ -1,0 +1,14 @@
+{
+  "description": "Late-arrival fixture where the ledger row for c has task_id and run_id removed. No local record for c exists.",
+  "mock_mode": "synthetic",
+  "role": "unattributable",
+  "snapshots": [
+    30,
+    40
+  ],
+  "title": "Ledger c lost its task_id and run_id (call ID kept)",
+  "window": [
+    0,
+    30
+  ]
+}

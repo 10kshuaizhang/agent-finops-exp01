@@ -1,0 +1,6 @@
+{
+  "description": "Counterexample plus exact copies of ledger b, ledger d (later arrival), and the start/completion events of b and d.",
+  "mock_mode": "synthetic",
+  "role": "duplicate_import",
+  "title": "Exact duplicate imports must not change counts"
+}

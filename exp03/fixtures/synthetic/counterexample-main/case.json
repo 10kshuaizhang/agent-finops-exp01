@@ -1,0 +1,6 @@
+{
+  "description": "Rows a,b (task T1) and c,d (task T2). a: start only (crash before send). c: ledger only (local telemetry removed by fault injection). Built from the handoff design table; the reconciler rebuilds all outputs from these raw records.",
+  "mock_mode": "synthetic",
+  "role": "counterexample",
+  "title": "Equal totals, wrong per-task attribution (4-row counterexample)"
+}
